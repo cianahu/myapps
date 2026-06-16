@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>你的姓名/暱稱 的 MyApps 應用總覽</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen flex flex-col">
+
+    <header class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-12 px-4 shadow-md text-center">
+        <h1 class="text-3xl md:text-4xl font-bold tracking-wide">🚀 [你的姓名/暱稱] 的 MyApps 應用總覽</h1>
+        <p class="mt-2 text-blue-100 text-sm md:text-base">智慧化網頁程式期末專題成果展示</p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12 flex-grow w-full">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="bg-white rounded-xl shadow-md overflow-hidden transform hover:-translate-y-2 hover:shadow-xl transition-all duration-300 flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="text-xs font-semibold text-blue-600 uppercase tracking-wide mb-1">實用工具類</div>
+                    <h2 class="text-xl font-bold text-gray-950 mb-2">專注倒數計時器</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        整合番茄鐘工作法，幫助你高效管理時間。支援自訂專注與休息時間，並具備網頁音效提示功能。
+                    </p>
+                </div>
+                <div class="p-6 bg-gray-50 border-t border-gray-100">
+                    <a href="./timer/index.html" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-medium py-2.5 px-4 rounded-lg transition-colors duration-200">
+                        開啟頁面
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden transform hover:-translate-y-2 hover:shadow-xl transition-all duration-300 flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="text-xs font-semibold text-emerald-600 uppercase tracking-wide mb-1">互動遊戲類</div>
+                    <h2 class="text-xl font-bold text-gray-950 mb-2">絢麗記憶翻牌工坊</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        經典的卡牌記憶遊戲。具備精緻的翻牌動畫與計時/計步功能，考驗你的大腦短期記憶極限！
+                    </p>
+                </div>
+                <div class="p-6 bg-gray-50 border-t border-gray-100">
+                    <a href="./memory-game/index.html" class="block text-center bg-emerald-600 hover:bg-emerald-700 text-white font-medium py-2.5 px-4 rounded-lg transition-colors duration-200">
+                        開始挑戰
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-md overflow-hidden transform hover:-translate-y-2 hover:shadow-xl transition-all duration-300 flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="text-xs font-semibold text-purple-600 uppercase tracking-wide mb-1">數位學習類</div>
+                    <h2 class="text-xl font-bold text-gray-950 mb-2">前端技術互動測驗</h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        針對 HTML/CSS/JS 的觀念大考驗。具備即時對錯回饋、動態計分系統，並在結束時給予完整的成果分析。
+                    </p>
+                </div>
+                <div class="p-6 bg-gray-50 border-t border-gray-100">
+                    <a href="./quiz/index.html" class="block text-center bg-purple-600 hover:bg-purple-700 text-white font-medium py-2.5 px-4 rounded-lg transition-colors duration-200">
+                        開始測驗
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 text-center py-6 text-sm border-t border-gray-800">
+        &copy; 2026 [你的姓名]. All rights reserved. | 智慧化網頁程式期末專題
+    </footer>
+
+</body>
+</html>
