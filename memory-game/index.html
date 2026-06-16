@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>翻牌記憶大考驗</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-900 text-white min-h-screen flex flex-col items-center justify-center p-4 select-none">
+
+    <a href="../index.html" class="absolute top-6 left-6 text-slate-400 hover:text-white transition-colors flex items-center gap-2 text-sm bg-slate-800 px-4 py-2 rounded-lg shadow">
+        ← 返回應用總覽
+    </a>
+
+    <main class="max-w-md w-full text-center">
+        <h1 class="text-2xl font-bold tracking-wider text-emerald-400 mb-1">🎮 翻牌記憶大考驗</h1>
+        <p class="text-slate-400 text-xs mb-6">考驗你的大腦短期記憶極限！</p>
+
+        <div class="flex justify-between items-center bg-slate-800 px-6 py-3 rounded-xl mb-6 border border-slate-700 shadow-lg">
+            <div class="text-sm">
+                <span class="text-slate-400">翻牌次數：</span>
+                <span id="moves" class="font-mono font-bold text-emerald-400 text-lg">0</span>
+            </div>
+            <button id="restart-btn" class="bg-emerald-600 hover:bg-emerald-500 text-white font-medium text-sm py-1.5 px-4 rounded-lg transition-colors cursor-pointer shadow">
+                重新開始
+            </button>
+        </div>
+
+        <div id="game-board" class="grid grid-cols-4 gap-3 bg-slate-800/50 p-4 rounded-2xl border border-slate-700/50 aspect-square w-full">
+            </div>
+    </main>
+
+    <footer class="mt-8 text-xs text-slate-500">
+        智慧化網頁程式期末專題 | 互動遊戲類
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

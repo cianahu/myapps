@@ -1,0 +1,11 @@
+/* 自訂字體與滑鼠平滑效果 */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 讓倒數計時的大字體看起來更有科技感 */
+#timer-display {
+    font-variant-numeric: tabular-nums;
+    text-shadow: 0 0 20px rgba(99, 102, 241, 0.2);
+}

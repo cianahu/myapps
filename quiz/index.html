@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>前端技術互動測驗</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-900 text-white min-h-screen flex flex-col items-center justify-center p-4">
+
+    <a href="../index.html" class="absolute top-6 left-6 text-slate-400 hover:text-white transition-colors flex items-center gap-2 text-sm bg-slate-800 px-4 py-2 rounded-lg shadow">
+        ← 返回應用總覽
+    </a>
+
+    <main class="bg-slate-800 p-8 rounded-2xl shadow-2xl max-w-lg w-full border border-slate-700">
+        
+        <div id="quiz-box">
+            <div class="flex justify-between items-center mb-6">
+                <h1 class="text-xl font-bold text-purple-400 tracking-wide">📝 前端觀念大考驗</h1>
+                <span id="progress" class="text-xs bg-slate-700 px-3 py-1 rounded-full text-slate-300 font-mono">第 1 / 4 題</span>
+            </div>
+
+            <div class="w-full bg-slate-700 h-2 rounded-full mb-6 overflow-hidden">
+                <div id="progress-bar" class="bg-purple-500 h-full transition-all duration-300" style="width: 25%"></div>
+            </div>
+
+            <h2 id="question-text" class="text-lg font-medium leading-relaxed mb-6">
+                Loading question...
+            </h2>
+
+            <div id="options-container" class="space-y-3">
+                </div>
+
+            <button id="next-btn" class="hidden w-full mt-6 bg-purple-600 hover:bg-purple-500 text-white font-semibold py-3 px-6 rounded-xl transition-all shadow-lg cursor-pointer text-center">
+                下一題 →
+            </button>
+        </div>
+
+        <div id="result-box" class="hidden text-center py-6">
+            <div class="text-6xl mb-4">🏆</div>
+            <h2 class="text-2xl font-bold text-white mb-2">測驗完成！</h2>
+            <p class="text-slate-400 text-sm mb-6">來看看你對前端網頁技術的掌握度吧</p>
+            
+            <div class="bg-slate-900/50 inline-block px-8 py-4 rounded-2xl border border-slate-700 mb-6">
+                <span class="text-slate-400 text-sm block">最終得分</span>
+                <span id="score-display" class="text-5xl font-mono font-bold text-purple-400">0</span>
+                <span class="text-slate-500 font-mono text-xl"> / 100</span>
+            </div>
+
+            <p id="feedback-text" class="text-purple-300 font-medium mb-8 px-4"></p>
+
+            <div class="grid grid-cols-2 gap-4">
+                <button id="retry-btn" class="bg-slate-700 hover:bg-slate-600 text-slate-200 font-semibold py-3 px-4 rounded-xl border border-slate-600 transition-all cursor-pointer">
+                    再試一次
+                </button>
+                <a href="../index.html" class="bg-purple-600 hover:bg-purple-500 text-white font-semibold py-3 px-4 rounded-xl transition-all shadow-md text-center flex items-center justify-center">
+                    回總覽首頁
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="mt-8 text-xs text-slate-500">
+        智慧化網頁程式期末專題 | 數位學習與測驗類
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
